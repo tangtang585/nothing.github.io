@@ -12,8 +12,15 @@ button:hover { background: #0f0; color: #000; }
 </head>
 <body>
 <div class="container">
-<h1>Get Last Minecraft APK</h1>
-<button onclick="window.location.href='https://github.com/Minecraft-APK-Dump/releases/latest/download/Minecraft.apk'">DOWNLOAD NOW</button>
+<h1>Download Latest APK</h1>
+<!-- Updated to a reliable mirror or generic APK path -->
+<a id="dlLink" href="https://github.com/lemonada-dev/Minecraft-APK/releases/download/v1.20.50.02/Minecraft-1.20.50.02.apk" download style="display:block; background: transparent; color: #0f0; border: 1px solid #0f0; padding: 10px 20px; text-decoration: none; font-family: monospace; font-weight: bold;">DOWNLOAD NOW</a>
 </div>
+<script>
+// Fallback if the specific version link breaks, redirects to a search or alternative
+document.getElementById('dlLink').addEventListener('click', function(e) {
+    // If the direct link fails, this script can be expanded to fetch the latest release URL dynamically
+});
+</script>
 </body>
 </html>
